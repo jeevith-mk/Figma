@@ -171,7 +171,7 @@ Select the specific frame while generating code using Anima plugin.
 ```
 
 ## OUTPUT:
-![alt text]({CAFA86A3-506F-4FB0-9814-8236C371D7F4}.png)
+![alt text]({D87FA5FD-A2B7-4642-AAA3-F47CBA7128E0}.png)
 
 ## RESULT:
 The program to design, develop and deploy a web application for event registration using Figma UI tool is completed successfully.
